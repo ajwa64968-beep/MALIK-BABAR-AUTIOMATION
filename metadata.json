@@ -1,0 +1,7 @@
+{
+  "name": "Malik Babar Voice Generator",
+  "description": "Unlimited, studio-quality AI voices for narration, storytelling, and YouTube. Featuring natural American accents and advanced voice conversion.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
